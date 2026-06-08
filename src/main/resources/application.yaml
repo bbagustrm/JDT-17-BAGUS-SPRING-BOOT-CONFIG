@@ -5,6 +5,8 @@ spring:
     basename: language/messages
     encoding: UTF-8
     cache-duration: 3600
+server:
+  port: 8081
 store:
   name: "Indivara Mini Store"
   city: "Jakarta"
